@@ -1,0 +1,5 @@
+Una de las muchas aplicaciones de la IA en la ingenieria en computación es la revisión de código. Por ejemplo, podemos usarla para evaluar la
+viabilidad de una nueva implementación. El proceso sería el siguiente: 1 Proporcionar el código a la IA. 2 Describir la nueva implementación 
+que planeamos realizar. 3 Explicar las razones que justifican esta modificación. 4 Preguntar si la propuesta es correcta o práctia. Una vez que 
+la IA proporcione su respuesta, es nuestro deber analizarla, revisar su sugerencia y decidir si la consideramos o no. La IA es una herramienta
+poderosa que potencia nuestras capacidades, pero el juicio final y la toma de decisiones siempre deben recaer en el ser humano.
